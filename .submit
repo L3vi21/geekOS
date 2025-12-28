@@ -1,0 +1,11 @@
+# Submit server .submit file for
+#  Course CMSC412
+#  Project Project 1: Fork &amp; Exec
+
+courseName=CMSC412
+semester=202508
+projectNumber=Project 5B
+courseKey=427e1cf15c631645
+authentication.type=cas
+baseURL=https://submit.cs.umd.edu:443/fall2025
+submitURL=https://submit.cs.umd.edu:443/fall2025/eclipse/SubmitProjectViaEclipse
